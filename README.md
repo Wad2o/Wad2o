@@ -4,7 +4,7 @@
   <img src="https://github.com/Wad2o.png" width="140" alt="Idris Mohamed Akram" />
 </a>
 
-# Idris Mohamed Akram 👋
+# Idris Mohamed Akram 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=38BDF8&center=true&vCenter=true&width=600&lines=Freelance+Developer;Exploring+Machine+Learning+%26+Agentic+AI;Third-year+university+student" alt="Animated introduction" />
 
